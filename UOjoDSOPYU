@@ -1,0 +1,12 @@
+import random
+
+colors = ['red', 'blue', 'green', 'yellow', 'orange', 'purple']
+shapes = ['circle', 'square', 'triangle', 'star', 'heart']
+numbers = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+
+for i in range(10):
+    color = random.choice(colors)
+    shape = random.choice(shapes)
+    number = random.choice(numbers)
+
+    print(f'{color} {shape} with {number} sides')
